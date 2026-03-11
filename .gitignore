@@ -1,0 +1,25 @@
+# MAVEN 
+
+target/
+
+# JAVA 
+
+*.class
+
+# IDEs (VS Code, IntelliJ, Eclipse) 
+.vscode/
+.project
+.classpath
+.settings/
+*.iml
+*.iws
+.idea/
+
+# --- SISTEMA OPERATIVO ---
+
+Thumbs.db
+.DS_Store
+
+# --- LOGS ---
+
+*.log
