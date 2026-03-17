@@ -8,7 +8,7 @@ public class UsuarioDTO implements Serializable {
     private String email;
     private String password;
     private String rol;
-
+    private int totalLibros;
 
     public UsuarioDTO() {
     }
@@ -52,5 +52,12 @@ public class UsuarioDTO implements Serializable {
     public void setRol(String rol) {
         this.rol = rol;
     }
+
+    public int getTotalLibros() {
+        return totalLibros;
+    }
+
+    public void setTotalLibros(int totalLibros) {
+        this.totalLibros = totalLibros;
+    }
 }
-    
