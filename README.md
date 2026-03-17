@@ -33,7 +33,6 @@ CREATE TABLE usuarios (
     rol VARCHAR(20) -- 'ADMIN' o 'ESTUDIANTE'
 );
 
--- Tabla de Libros
 CREATE TABLE libros (
     id SERIAL PRIMARY KEY,
     titulo VARCHAR(200),
@@ -43,7 +42,7 @@ CREATE TABLE libros (
     disponible BOOLEAN DEFAULT TRUE
 );
 
--- Tabla de Préstamos (Relacional)
+
 CREATE TABLE prestamos (
     id SERIAL PRIMARY KEY,
     libro_id INT REFERENCES libros(id),
